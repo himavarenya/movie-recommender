@@ -1,6 +1,7 @@
 import requests
+import streamlit as st
 
-API_KEY = "YOUR_TMDB_API_KEY_HERE"
+API_KEY = st.secrets["TMDB_API_KEY"]
 
 
 def fetch_movie_details(movie_name):
